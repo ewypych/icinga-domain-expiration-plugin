@@ -68,6 +68,7 @@ Supported Top-level Domains
 * in
 * fm
 * xyz
+* one
 
 Supported Whois Servers
 
