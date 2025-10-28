@@ -318,7 +318,7 @@ check_domain()
 
 	elif [ "$DTYPE" == "co" ]
 	then
-		EXDATE_TMP=$(${WHOIS} -h whois.nic.co "${1}" | grep -i 'Expiry Date' | ${AWK} '{ print $4 }' )
+		EXDATE_TMP=$(${WHOIS} -h whois.registry.co "${1}" | grep -i 'Expiry Date' | ${AWK} '{ print $4 }' )
 		if [ -z "$EXDATE_TMP" ]
 			then
 				EXP_DAYS=NULL
